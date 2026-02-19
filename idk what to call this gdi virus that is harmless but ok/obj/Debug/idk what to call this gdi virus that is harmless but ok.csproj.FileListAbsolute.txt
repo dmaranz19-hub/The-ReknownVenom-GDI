@@ -1,0 +1,8 @@
+C:\Users\DMARA\source\repos\idk what to call this gdi virus that is harmless but ok\bin\Debug\idk what to call this gdi virus that is harmless but ok.exe
+C:\Users\DMARA\source\repos\idk what to call this gdi virus that is harmless but ok\bin\Debug\idk what to call this gdi virus that is harmless but ok.pdb
+C:\Users\DMARA\source\repos\idk what to call this gdi virus that is harmless but ok\obj\Debug\idk what to call this gdi virus that is harmless but ok.csproj.AssemblyReference.cache
+C:\Users\DMARA\source\repos\idk what to call this gdi virus that is harmless but ok\obj\Debug\idk_what_to_call_this_gdi_virus_that_is_harmless_but_ok.Properties.Resources.resources
+C:\Users\DMARA\source\repos\idk what to call this gdi virus that is harmless but ok\obj\Debug\idk what to call this gdi virus that is harmless but ok.csproj.GenerateResource.cache
+C:\Users\DMARA\source\repos\idk what to call this gdi virus that is harmless but ok\obj\Debug\idk what to call this gdi virus that is harmless but ok.csproj.CoreCompileInputs.cache
+C:\Users\DMARA\source\repos\idk what to call this gdi virus that is harmless but ok\obj\Debug\idk what to call this gdi virus that is harmless but ok.exe
+C:\Users\DMARA\source\repos\idk what to call this gdi virus that is harmless but ok\obj\Debug\idk what to call this gdi virus that is harmless but ok.pdb
